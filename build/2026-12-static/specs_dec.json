@@ -121,14 +121,14 @@
   ]
  },
  {
-  "slug": "aec-reintubation",
+  "slug": "thyroid-stridor",
   "date": "DEC 4",
   "slides": [
    {
     "type": "cover",
     "kicker": "BOARD-STYLE CASE",
-    "title": "He fails extubation with the exchange catheter still in.",
-    "size": 80,
+    "title": "Stridor 30 minutes after a thyroidectomy.",
+    "size": 84,
     "hand": "Decide before you swipe.",
     "photo": "home-2"
    },
@@ -136,76 +136,76 @@
     "type": "text",
     "title": "The case",
     "fs": 38,
+    "center": true,
     "paras": [
-     "A 59-year-old, 96-kg man with ankylosing spondylitis and a **fixed, flexed cervical spine**. Awake bronchoscopic intubation, then a 4-hour laparoscopic colectomy in steep head-down tilt.",
-     "Extubated awake over an **11-Fr airway exchange catheter**, taped at 23 cm at the teeth. Train-of-four ratio 0.95.",
-     "45 minutes later in PACU: **inspiratory stridor** and accessory muscle use. Nebulized epinephrine and oxygen at 15 L/min by nonrebreathing mask have not helped.",
-     "**SpO2 86% and falling. PaCO2 68 mm Hg. Hard to rouse.**"
-    ],
-    "center": true
+     "A 58-year-old woman has a total thyroidectomy for a **large multinodular goiter with substernal extension**. The dissection ran close to **both tracheoesophageal grooves**.",
+     "Before closing, the surgeon confirms the trachea is firm and patent. Extubation is smooth.",
+     "About 30 minutes later in PACU: **biphasic stridor that keeps getting worse** and increased work of breathing.",
+     "**The incision is soft and flat, with no neck swelling. SpO2 88% on a nonrebreathing mask.**"
+    ]
    },
    {
     "type": "list",
-    "title": "What's the best way to proceed?",
+    "title": "What is the most likely cause?",
     "fs": 37,
     "gap": 30,
+    "center": true,
     "items": [
-     "A) Remove the catheter, then intubate with a hyperangulated videolaryngoscope",
-     "B) Pass a tracheal tube over the catheter while a videolaryngoscope lifts the tongue",
-     "C) Jet-ventilate through the catheter at 50 psi until SpO2 is above 95%",
-     "D) Insufflate oxygen through the catheter at 10 L/min and reassess in 5 minutes",
-     "E) Leave the catheter in place and apply mask CPAP with repeat nebulized epinephrine"
-    ],
-    "center": true
+     "A) Expanding cervical hematoma compressing the airway",
+     "B) Unilateral recurrent laryngeal nerve injury",
+     "C) Bilateral recurrent laryngeal nerve injury",
+     "D) Acute hypocalcemia from parathyroid injury, causing laryngospasm",
+     "E) Tracheomalacia from long-standing goiter compression"
+    ]
    },
    {
     "type": "case5",
-    "title": "Answer: B",
+    "title": "Answer: C",
+    "center": true,
+    "fs": 35,
     "dx": {
-     "label": "THE PROBLEM",
-     "name": "Failed extubation",
-     "text": "Stridor after hours head-down points to airway edema. He is hypoxemic, hypercapnic and losing consciousness despite epinephrine. He needs a tube."
+     "label": "THE DIAGNOSIS",
+     "name": "Bilateral recurrent laryngeal nerve injury",
+     "text": "With both nerves injured, both vocal folds sit near the midline and cannot open. Airflow is obstructed in both phases of breathing."
     },
     "items": [
-     "The catheter was left in the trachea for exactly this. It is the one assured path back in.",
-     "Pass the tube over it. A videolaryngoscope retracts the tongue and lets you watch the tube pass the glottis, where a blind tube tends to catch.",
-     "Give oxygen by mask or high-flow nasal cannula while you set up, **not through the catheter**."
-    ],
-    "center": true,
-    "fs": 35
+     "Thyroidectomy is the most common cause of bilateral recurrent laryngeal nerve injury.",
+     "It shows up at or soon after extubation, as stridor and respiratory distress with a neck that looks normal.",
+     "**Secure the airway.** She may need reintubation now, and a tracheostomy if the folds do not recover."
+    ]
    },
    {
     "type": "list",
     "title": "Why not the others",
     "fs": 33,
     "gap": 22,
-    "items": [
-     "A) Removing the catheter discards the guide in a man whose first intubation needed an awake bronchoscope.",
-     "C) Jet ventilation through an exchange catheter has caused pneumothorax, cardiovascular collapse and deaths, above all when gas cannot escape a narrowed upper airway.",
-     "D) Guidelines advise against routine oxygen through the catheter. The Canadian group allows it only if unavoidable, at no more than 2 L/min.",
-     "E) CPAP and epinephrine are early measures. Falling SpO2, PaCO2 68 and a dropping level of consciousness mean extubation has failed."
-    ],
+    "center": true,
     "share": "Save this one. Send it to your study partner.",
-    "center": true
+    "items": [
+     "A) A hematoma that compresses the airway shows as neck swelling. Her incision is soft and flat.",
+     "B) One injured nerve changes the voice and raises aspiration risk. It does not usually obstruct the airway.",
+     "D) Hypocalcemia after parathyroid injury typically takes 24 to 72 hours to cause symptoms. This is 30 minutes.",
+     "E) The trachea was checked and found firm and patent before the neck was closed."
+    ]
    },
    {
     "type": "sources",
     "title": "Sources",
+    "center": true,
+    "sf": 29,
+    "notefs": 28,
     "groups": [
      {
-      "label": "GUIDELINES",
+      "label": "REVIEWS AND CASE SERIES",
       "items": [
-       "Law JA et al. Canadian Airway Focus Group updated consensus-based recommendations for management of the difficult airway: part 2. Can J Anaesth 2021;68:1405–1436.",
-       "Kundra P et al. All India Difficult Airway Association 2025 guidelines for extubation of the \"at-risk\" airway. Indian J Anaesth 2025;69:1187–1207.",
-       "Apfelbaum JL et al. 2022 ASA Practice Guidelines for Management of the Difficult Airway. Anesthesiology 2022;136:31–81."
+       "Murray B, Tandon S, Dempsey G. Ambulatory thyroidectomy: an anesthesiologist's perspective. Local Reg Anesth 2017;10:31–39.",
+       "Dispenza F et al. Treatment of bilateral vocal cord paralysis following permanent recurrent laryngeal nerve injury. Am J Otolaryngol 2012;33:285–288.",
+       "Bilateral Vocal Cord Paralysis. StatPearls. StatPearls Publishing; updated July 10, 2023."
       ]
      }
     ],
-    "further": "Morgan & Mikhail's Clinical Anesthesiology, 7th ed., Ch. 19: Airway Management, p. 335.",
-    "note": "From the MACPrep question bank. For education only. Not medical advice.",
-    "center": true,
-    "sf": 29,
-    "notefs": 28
+    "further": "Morgan & Mikhail's Clinical Anesthesiology, 7th ed., Ch. 35: Anesthesia for Patients with Endocrine Disease, p. 764.",
+    "note": "From the MACPrep question bank. For education only. Not medical advice."
    }
   ]
  },
