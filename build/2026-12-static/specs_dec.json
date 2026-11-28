@@ -1,0 +1,310 @@
+[
+ {
+  "slug": "where-caas-practice",
+  "date": "DEC 2",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "CAA CAREER",
+    "title": "Where can CAAs practice in 2026?",
+    "size": 88,
+    "sub": "24 jurisdictions, by the ASA's count. Four states have passed licensure laws since 2023.",
+    "photo": "home-3"
+   },
+   {
+    "type": "chips",
+    "title": "Licensed by state law",
+    "groups": [
+     {
+      "label": "18 STATES AND WASHINGTON, DC",
+      "tint": true,
+      "chips": [
+       "Alabama",
+       "Colorado",
+       "Florida",
+       "Georgia",
+       "Indiana",
+       "Missouri",
+       "Nevada",
+       "New Mexico",
+       "North Carolina",
+       "Ohio",
+       "Oklahoma",
+       "South Carolina",
+       "Tennessee",
+       "Utah",
+       "Vermont",
+       "Virginia",
+       "Washington",
+       "Wisconsin",
+       "Washington, DC"
+      ],
+      "text": "In these places, CAA practice is written into state law."
+     }
+    ],
+    "chip": 38,
+    "fs": 36,
+    "center": true
+   },
+   {
+    "type": "chips",
+    "title": "Under physician delegation",
+    "groups": [
+     {
+      "label": "NO SEPARATE CAA LICENSE",
+      "chips": [
+       "Kansas",
+       "Michigan",
+       "Pennsylvania",
+       "Texas"
+      ],
+      "text": "A physician anesthesiologist delegates the work to the CAA. The ASA lists all four this way."
+     },
+     {
+      "label": "ONE TO READ CLOSELY",
+      "chips": [
+       "Kentucky"
+      ],
+      "text": "Kentucky is on the ASA's list of 24. Its requirements differ from the licensure states, so read the Kentucky Board of Medical Licensure's rules before you plan around it."
+     }
+    ],
+    "chip": 40,
+    "fs": 36,
+    "center": true
+   },
+   {
+    "type": "list",
+    "title": "The four newest",
+    "items": [
+     "**Nevada:** licensure law passed in 2023.",
+     "**Washington:** licensure law passed in 2024.",
+     "**Virginia:** licensure law passed in 2025. Confirm with the Board of Medicine that licenses are being issued.",
+     "**Tennessee:** licensure law passed in 2025."
+    ],
+    "note": "A law passing and the first license being issued can be months apart. Check the state board before you count on a start date.",
+    "fs": 40,
+    "gap": 34,
+    "center": true,
+    "notefs": 31
+   },
+   {
+    "type": "list",
+    "title": "Before you plan a move",
+    "items": [
+     "Read the state medical board's own page. Lists like this one go out of date.",
+     "Ask the group how CAAs are credentialed at that hospital.",
+     "Ask AAAA or the state academy what is pending. New bills are filed every session."
+    ],
+    "share": "Send this to a classmate deciding where to live.",
+    "fs": 42,
+    "gap": 40,
+    "center": true
+   },
+   {
+    "type": "sources",
+    "title": "Sources",
+    "groups": [
+     {
+      "label": "CHECKED NOV 28, 2026",
+      "items": [
+       "American Society of Anesthesiologists. Certified Anesthesiologist Assistants (page updated Sept 2025). asahq.org",
+       "Becker's ASC Review. Where CAA licensure stands by state. Aug 5, 2025.",
+       "AnesthesiaJobs.com. Where CAAs can practice (reviewed Nov 23, 2026)."
+      ]
+     }
+    ],
+    "note": "State rules change. Confirm with the state medical board before you make plans.",
+    "sf": 31,
+    "notefs": 31,
+    "center": true
+   }
+  ]
+ },
+ {
+  "slug": "aec-reintubation",
+  "date": "DEC 4",
+  "slides": [
+   {
+    "type": "cover",
+    "kicker": "BOARD-STYLE CASE",
+    "title": "He fails extubation with the exchange catheter still in.",
+    "size": 80,
+    "hand": "Decide before you swipe.",
+    "photo": "home-2"
+   },
+   {
+    "type": "text",
+    "title": "The case",
+    "fs": 38,
+    "paras": [
+     "A 59-year-old, 96-kg man with ankylosing spondylitis and a **fixed, flexed cervical spine**. Awake bronchoscopic intubation, then a 4-hour laparoscopic colectomy in steep head-down tilt.",
+     "Extubated awake over an **11-Fr airway exchange catheter**, taped at 23 cm at the teeth. Train-of-four ratio 0.95.",
+     "45 minutes later in PACU: **inspiratory stridor** and accessory muscle use. Nebulized epinephrine and oxygen at 15 L/min by nonrebreathing mask have not helped.",
+     "**SpO2 86% and falling. PaCO2 68 mm Hg. Hard to rouse.**"
+    ],
+    "center": true
+   },
+   {
+    "type": "list",
+    "title": "What's the best way to proceed?",
+    "fs": 37,
+    "gap": 30,
+    "items": [
+     "A) Remove the catheter, then intubate with a hyperangulated videolaryngoscope",
+     "B) Pass a tracheal tube over the catheter while a videolaryngoscope lifts the tongue",
+     "C) Jet-ventilate through the catheter at 50 psi until SpO2 is above 95%",
+     "D) Insufflate oxygen through the catheter at 10 L/min and reassess in 5 minutes",
+     "E) Leave the catheter in place and apply mask CPAP with repeat nebulized epinephrine"
+    ],
+    "center": true
+   },
+   {
+    "type": "case5",
+    "title": "Answer: B",
+    "dx": {
+     "label": "THE PROBLEM",
+     "name": "Failed extubation",
+     "text": "Stridor after hours head-down points to airway edema. He is hypoxemic, hypercapnic and losing consciousness despite epinephrine. He needs a tube."
+    },
+    "items": [
+     "The catheter was left in the trachea for exactly this. It is the one assured path back in.",
+     "Pass the tube over it. A videolaryngoscope retracts the tongue and lets you watch the tube pass the glottis, where a blind tube tends to catch.",
+     "Give oxygen by mask or high-flow nasal cannula while you set up, **not through the catheter**."
+    ],
+    "center": true,
+    "fs": 35
+   },
+   {
+    "type": "list",
+    "title": "Why not the others",
+    "fs": 33,
+    "gap": 22,
+    "items": [
+     "A) Removing the catheter discards the guide in a man whose first intubation needed an awake bronchoscope.",
+     "C) Jet ventilation through an exchange catheter has caused pneumothorax, cardiovascular collapse and deaths, above all when gas cannot escape a narrowed upper airway.",
+     "D) Guidelines advise against routine oxygen through the catheter. The Canadian group allows it only if unavoidable, at no more than 2 L/min.",
+     "E) CPAP and epinephrine are early measures. Falling SpO2, PaCO2 68 and a dropping level of consciousness mean extubation has failed."
+    ],
+    "share": "Save this one. Send it to your study partner.",
+    "center": true
+   },
+   {
+    "type": "sources",
+    "title": "Sources",
+    "groups": [
+     {
+      "label": "GUIDELINES",
+      "items": [
+       "Law JA et al. Canadian Airway Focus Group updated consensus-based recommendations for management of the difficult airway: part 2. Can J Anaesth 2021;68:1405–1436.",
+       "Kundra P et al. All India Difficult Airway Association 2025 guidelines for extubation of the \"at-risk\" airway. Indian J Anaesth 2025;69:1187–1207.",
+       "Apfelbaum JL et al. 2022 ASA Practice Guidelines for Management of the Difficult Airway. Anesthesiology 2022;136:31–81."
+      ]
+     }
+    ],
+    "further": "Morgan & Mikhail's Clinical Anesthesiology, 7th ed., Ch. 19: Airway Management, p. 335.",
+    "note": "From the MACPrep question bank. For education only. Not medical advice.",
+    "center": true,
+    "sf": 29,
+    "notefs": 28
+   }
+  ]
+ },
+ {
+  "slug": "why-i-built-macprep",
+  "date": "DEC 5",
+  "slides": [
+   {
+    "type": "photocover",
+    "photo": "home-1",
+    "title": "Why I built MACPrep.",
+    "size": 104
+   },
+   {
+    "type": "quote",
+    "top": 190,
+    "quote": "I'm Jake, a practicing CAA. I work in __cardiac anesthesia.__",
+    "fs": 46,
+    "paras": [
+     "When I studied for boards, I couldn't find prep written for our exam where I could check the answers for myself."
+    ],
+    "center": true,
+    "qsize": 88
+   },
+   {
+    "type": "list",
+    "title": "So I built what I wanted.",
+    "fs": 46,
+    "gap": 44,
+    "top": 290,
+    "items": [
+     "Every answer choice is explained, right or wrong.",
+     "Every question is tied to a source you can open.",
+     "Every question has textbook further reading, with the chapter and the page."
+    ],
+    "center": true,
+    "h1": 70
+   },
+   {
+    "type": "quote",
+    "top": 190,
+    "quote": "I read and sign off on __every question__ before it goes live.",
+    "fs": 46,
+    "paras": [
+     "And I still use it to teach the students I precept."
+    ],
+    "center": true,
+    "qsize": 88
+   },
+   {
+    "type": "quote",
+    "top": 190,
+    "quote": "If something is ever wrong, __tell me.__",
+    "fs": 46,
+    "paras": [
+     "Every question has a Report button, and the reports come to me.",
+     "Three free sample questions, no account needed: link in bio."
+    ],
+    "share": "Send this to a classmate who's testing soon.",
+    "center": true,
+    "qsize": 88
+   }
+  ]
+ },
+ {
+  "slug": "preview-dec19",
+  "date": "DEC 19",
+  "slides": [
+   {
+    "type": "photocover",
+    "photo": "home-3",
+    "title": "CAA. Husband. Dad.",
+    "size": 104
+   },
+   {
+    "type": "text",
+    "paras": [
+     "placeholder"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "preview-dec25",
+  "date": "DEC 25",
+  "slides": [
+   {
+    "type": "photocover",
+    "photo": "home-2",
+    "title": "Merry Christmas from my family to yours.",
+    "size": 84,
+    "kicker": "FROM JAKE AND FAMILY"
+   },
+   {
+    "type": "text",
+    "paras": [
+     "placeholder"
+    ]
+   }
+  ]
+ }
+]
