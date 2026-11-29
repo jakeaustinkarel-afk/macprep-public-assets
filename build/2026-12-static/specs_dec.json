@@ -141,7 +141,7 @@
     "paras": [
      "A 58-year-old woman has a total thyroidectomy for a **large multinodular goiter with substernal extension**. The dissection ran close to **both tracheoesophageal grooves**.",
      "Before closing, the surgeon confirms the trachea is firm and patent. Extubation is smooth.",
-     "About 30 minutes later in PACU: **biphasic stridor that is getting worse** and increased work of breathing.",
+     "About 30 minutes later in PACU: **stridor that is getting worse** and increased work of breathing.",
      "**The incision is soft and flat, with no neck swelling. SpO2 88% on a non-rebreather mask.**"
     ]
    },
@@ -168,25 +168,25 @@
     "dx": {
      "label": "THE DIAGNOSIS",
      "name": "Bilateral recurrent laryngeal nerve injury",
-     "text": "With both nerves injured, both vocal folds sit near the midline and cannot open. Airflow is obstructed in both phases of breathing."
+     "text": "With both nerves injured, the vocal folds are left closed near the midline, and the airway obstructs."
     },
     "items": [
      "Thyroidectomy is the most common cause of bilateral recurrent laryngeal nerve injury.",
-     "It shows up at or soon after extubation, as stridor and respiratory distress with a neck that looks normal.",
+     "It usually shows itself early. In one series of 30 patients, 26 presented in the perioperative period.",
      "**Secure the airway.** She may need reintubation now, and a tracheostomy if the folds do not recover."
     ]
    },
    {
     "type": "list",
     "title": "Why not the others",
-    "fs": 33,
+    "fs": 32,
     "gap": 22,
     "center": true,
     "share": "Save this one. Send it to your study partner.",
     "items": [
-     "A) A hematoma that compresses the airway shows as neck swelling. Her incision is soft and flat.",
+     "A) The classic signs of a neck hematoma are swelling, a larger neck and a feeling of tightness. Her incision is soft and flat.",
      "B) One injured nerve changes the voice and raises aspiration risk. It does not usually obstruct the airway.",
-     "D) Low calcium after parathyroid injury develops later. It is diagnosed from the level 24 hours after surgery, not 30 minutes after extubation.",
+     "D) Hypocalcemia after thyroid surgery usually begins about 24 to 48 hours later. This is 30 minutes.",
      "E) The trachea was checked and found firm and patent before the neck was closed."
     ]
    },
@@ -194,16 +194,17 @@
     "type": "sources",
     "title": "Sources",
     "center": true,
-    "sf": 27,
+    "sf": 25,
     "notefs": 28,
     "groups": [
      {
-      "label": "REVIEWS AND CASE SERIES",
+      "label": "WHAT EACH CLAIM RESTS ON",
       "items": [
        "Murray B, Tandon S, Dempsey G. Ambulatory thyroidectomy: an anesthesiologist's perspective. Local Reg Anesth 2017;10:31–39.",
        "Dispenza F et al. Treatment of bilateral vocal cord paralysis following permanent recurrent laryngeal nerve injury. Am J Otolaryngol 2012;33:285–288.",
        "Bilateral Vocal Cord Paralysis. StatPearls. StatPearls Publishing; updated July 10, 2023.",
-       "Lorente-Poch L et al. Defining the syndromes of parathyroid failure after total thyroidectomy. Gland Surg 2015;4:82–90."
+       "Graves CE, Kuhn MA. Respiratory distress after neck surgery: two cases of postoperative cervical hematoma. AHRQ WebM&M, Jan 2023.",
+       "Lewis JL III. Hypoparathyroidism. Merck Manual Professional Edition; reviewed June 2026."
       ]
      }
     ],
