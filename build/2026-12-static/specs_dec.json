@@ -129,7 +129,6 @@
     "kicker": "BOARD-STYLE CASE",
     "title": "Stridor 30 minutes after a thyroidectomy.",
     "size": 84,
-    "hand": "Decide before you swipe.",
     "photo": "home-2"
    },
    {
@@ -156,7 +155,8 @@
      "C) Bilateral recurrent laryngeal nerve injury",
      "D) Acute hypocalcemia from parathyroid injury, causing laryngospasm",
      "E) Tracheomalacia from long-standing goiter compression"
-    ]
+    ],
+    "share": "Decide before you swipe."
    },
    {
     "type": "case5",
