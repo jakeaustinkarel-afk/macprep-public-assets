@@ -143,8 +143,8 @@ def build(s, idx, total, date):
     if t == 'photocover':
         body = (f'<div class="photo" style="background-image:url({cover_uri(s["photo"])})"></div><div class="shade"></div>'
                 f'<div class="chipw"><img src="{LOGO}"></div><div class="date">{date}</div>'
-                f'<div class="pcbox"><div class="kick">{md(s.get("kicker", "FROM JAKE"))}</div><h1>{md(s["title"])}</h1>'
-                f'<div class="who"><b>Jake Karel, CAA</b> · Practicing CAA · founder of MACPrep</div></div>{foot}')
+                f'<div class="pcbox">' + (f'<div class="kick">{md(s["kicker"])}</div>' if s.get("kicker") else '') + f'<h1>{md(s["title"])}</h1>'
+                f'<div class="who"><b>Jake Karel, CAA</b> · Founder of MACPrep</div></div>{foot}')
         return f'<html><head><style>{css}</style></head><body class="pc">{body}</body></html>'
     if t == 'cover':
         extra = ''
@@ -154,7 +154,7 @@ def build(s, idx, total, date):
             extra += f'<div class="hand">{md(s["hand"])}</div>'
         body = (f'{head}<div class="kick">{md(s["kicker"])}</div><h1>{md(s["title"])}{extra}</h1>'
                 f'<div class="by"><img src="{byline_uri(s["photo"])}"><div><div class="nm">Jake Karel, CAA</div>'
-                f'<div class="rl">Practicing CAA<br>founder of MACPrep</div></div></div>{foot}')
+                f'<div class="rl">Founder of MACPrep</div></div></div>{foot}')
         return f'<html><head><style>{css}</style></head><body class="cover">{body}</body></html>'
     title = f'<h1>{md(s["title"])}</h1>' if s.get('title') else ''
     top = s.get('top', 262 if s.get('title') else 190)

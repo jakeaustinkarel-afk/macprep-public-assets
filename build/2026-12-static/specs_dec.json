@@ -8,7 +8,7 @@
     "kicker": "CAA CAREER",
     "title": "Where can CAAs practice in 2026?",
     "size": 88,
-    "sub": "24 jurisdictions, by the ASA's count. Four states have passed licensure laws since 2023.",
+    "sub": "The 2026 list, state by state, and what to check before you plan a move.",
     "photo": "home-3"
    },
    {
@@ -65,7 +65,7 @@
       "chips": [
        "Kentucky"
       ],
-      "text": "Kentucky is on the ASA's list of 24. Its requirements differ from the licensure states, so read the Kentucky Board of Medical Licensure's rules before you plan around it."
+      "text": "Kentucky is on the ASA's list, but its requirements are different from the licensure states. Read the Kentucky Board of Medical Licensure's rules first."
      }
     ],
     "chip": 40,
@@ -74,14 +74,14 @@
    },
    {
     "type": "list",
-    "title": "The four newest",
+    "title": "The four newest laws",
     "items": [
-     "**Nevada:** licensure law passed in 2023.",
-     "**Washington:** licensure law passed in 2024.",
-     "**Virginia:** licensure law passed in 2025. Confirm with the Board of Medicine that licenses are being issued.",
-     "**Tennessee:** licensure law passed in 2025."
+     "**Nevada:** passed in 2023.",
+     "**Washington:** passed in 2024.",
+     "**Virginia:** passed in 2025.",
+     "**Tennessee:** passed in 2025."
     ],
-    "note": "A law passing and the first license being issued can be months apart. Check the state board before you count on a start date.",
+    "note": "A law passing and the first license being issued can be months apart. Check with the state board before you count on a start date.",
     "fs": 40,
     "gap": 34,
     "center": true,
@@ -95,7 +95,7 @@
      "Ask the group how CAAs are credentialed at that hospital.",
      "Ask AAAA or the state academy what is pending. New bills are filed every session."
     ],
-    "share": "Send this to a classmate deciding where to live.",
+    "share": "Send this to a classmate choosing where to work.",
     "fs": 42,
     "gap": 40,
     "center": true
@@ -129,7 +129,8 @@
     "kicker": "BOARD-STYLE CASE",
     "title": "Stridor 30 minutes after a thyroidectomy.",
     "size": 84,
-    "photo": "home-2"
+    "photo": "home-2",
+    "sub": "Smooth extubation. Soft, flat neck. SpO2 88%."
    },
    {
     "type": "text",
@@ -139,8 +140,8 @@
     "paras": [
      "A 58-year-old woman has a total thyroidectomy for a **large multinodular goiter with substernal extension**. The dissection ran close to **both tracheoesophageal grooves**.",
      "Before closing, the surgeon confirms the trachea is firm and patent. Extubation is smooth.",
-     "About 30 minutes later in PACU: **biphasic stridor that keeps getting worse** and increased work of breathing.",
-     "**The incision is soft and flat, with no neck swelling. SpO2 88% on a nonrebreathing mask.**"
+     "About 30 minutes later in PACU: **biphasic stridor that is getting worse** and increased work of breathing.",
+     "**The incision is soft and flat, with no neck swelling. SpO2 88% on a non-rebreather mask.**"
     ]
    },
    {
@@ -222,51 +223,60 @@
    {
     "type": "quote",
     "top": 190,
-    "quote": "I'm Jake, a practicing CAA. I work in __cardiac anesthesia.__",
-    "fs": 46,
-    "paras": [
-     "When I studied for boards, I couldn't find prep written for our exam where I could check the answers for myself."
-    ],
     "center": true,
-    "qsize": 88
+    "qsize": 70,
+    "fs": 44,
+    "quote": "I'm Jake. I'm a practicing Certified Anesthesiologist Assistant, and I specialize in __cardiac anesthesia.__",
+    "paras": [
+     "I work in the OR full time, and I precept anesthesiologist assistant students."
+    ]
+   },
+   {
+    "type": "quote",
+    "top": 190,
+    "center": true,
+    "qsize": 76,
+    "fs": 46,
+    "quote": "When I was studying for boards, prep felt __expensive and hit‑or‑miss.__",
+    "paras": [
+     "So I made the thing I wish I'd had."
+    ]
    },
    {
     "type": "list",
-    "title": "So I built what I wanted.",
-    "fs": 46,
-    "gap": 44,
+    "title": "What that means",
+    "h1": 70,
     "top": 290,
+    "fs": 42,
+    "gap": 40,
+    "center": true,
     "items": [
-     "Every answer choice is explained, right or wrong.",
-     "Every question is tied to a source you can open.",
-     "Every question has textbook further reading, with the chapter and the page."
-    ],
-    "center": true,
-    "h1": 70
+     "Every answer choice is explained. Not just why the right answer is right, but why the wrong ones are wrong.",
+     "Every question is tied to a source you can click straight through to.",
+     "Every question gives you the textbook chapter and page, so you can keep reading."
+    ]
    },
    {
     "type": "quote",
     "top": 190,
+    "center": true,
+    "qsize": 80,
+    "fs": 44,
     "quote": "I read and sign off on __every question__ before it goes live.",
-    "fs": 46,
     "paras": [
-     "And I still use it to teach the students I precept."
-    ],
-    "center": true,
-    "qsize": 88
+     "If one misses the mark, I want to hear about it. Every question has a Report button, and those reports come to me."
+    ]
    },
    {
     "type": "quote",
     "top": 190,
-    "quote": "If something is ever wrong, __tell me.__",
-    "fs": 46,
-    "paras": [
-     "Every question has a Report button, and the reports come to me.",
-     "Three free sample questions, no account needed: link in bio."
-    ],
-    "share": "Send this to a classmate who's testing soon.",
     "center": true,
-    "qsize": 88
+    "qsize": 76,
+    "fs": 44,
+    "quote": "See if the explanations help __before you spend anything.__",
+    "paras": [
+     "Three sample questions are free, with full explanations and no account needed. The link is in the bio."
+    ]
    }
   ]
  },
@@ -296,8 +306,7 @@
     "type": "photocover",
     "photo": "home-2",
     "title": "Merry Christmas from my family to yours.",
-    "size": 84,
-    "kicker": "FROM JAKE AND FAMILY"
+    "size": 84
    },
    {
     "type": "text",
