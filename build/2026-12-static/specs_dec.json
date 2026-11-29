@@ -61,11 +61,11 @@
       "text": "A physician anesthesiologist delegates the work to the CAA. The ASA lists all four this way."
      },
      {
-      "label": "ONE TO READ CLOSELY",
+      "label": "ONE WITH AN EXTRA REQUIREMENT",
       "chips": [
        "Kentucky"
       ],
-      "text": "Kentucky is on the ASA's list, but its requirements are different from the licensure states. Read the Kentucky Board of Medical Licensure's rules first."
+      "text": "Kentucky law has an anesthesiologist assistant practice as a licensed physician assistant who also completed an anesthesia program. Read the current statute before you plan around it."
      }
     ],
     "chip": 40,
@@ -109,7 +109,8 @@
       "items": [
        "American Society of Anesthesiologists. Certified Anesthesiologist Assistants (page updated Sept 2025). asahq.org",
        "Becker's ASC Review. Where CAA licensure stands by state. Aug 5, 2025.",
-       "AnesthesiaJobs.com. Where CAAs can practice (reviewed Nov 23, 2026)."
+       "AnesthesiaJobs.com. Where CAAs can practice (reviewed Nov 23, 2026).",
+       "Kentucky Revised Statutes 311.862, practice as an anesthesiology assistant (2021 text)."
       ]
      }
     ],
@@ -185,7 +186,7 @@
     "items": [
      "A) A hematoma that compresses the airway shows as neck swelling. Her incision is soft and flat.",
      "B) One injured nerve changes the voice and raises aspiration risk. It does not usually obstruct the airway.",
-     "D) Hypocalcemia after parathyroid injury typically takes 24 to 72 hours to cause symptoms. This is 30 minutes.",
+     "D) Low calcium after parathyroid injury develops later. It is diagnosed from the level 24 hours after surgery, not 30 minutes after extubation.",
      "E) The trachea was checked and found firm and patent before the neck was closed."
     ]
    },
@@ -193,7 +194,7 @@
     "type": "sources",
     "title": "Sources",
     "center": true,
-    "sf": 29,
+    "sf": 27,
     "notefs": 28,
     "groups": [
      {
@@ -201,7 +202,8 @@
       "items": [
        "Murray B, Tandon S, Dempsey G. Ambulatory thyroidectomy: an anesthesiologist's perspective. Local Reg Anesth 2017;10:31–39.",
        "Dispenza F et al. Treatment of bilateral vocal cord paralysis following permanent recurrent laryngeal nerve injury. Am J Otolaryngol 2012;33:285–288.",
-       "Bilateral Vocal Cord Paralysis. StatPearls. StatPearls Publishing; updated July 10, 2023."
+       "Bilateral Vocal Cord Paralysis. StatPearls. StatPearls Publishing; updated July 10, 2023.",
+       "Lorente-Poch L et al. Defining the syndromes of parathyroid failure after total thyroidectomy. Gland Surg 2015;4:82–90."
       ]
      }
     ],
@@ -228,7 +230,7 @@
     "fs": 44,
     "quote": "I'm Jake. I'm a practicing Certified Anesthesiologist Assistant, and I specialize in __cardiac anesthesia.__",
     "paras": [
-     "I work in the OR full time, and I precept anesthesiologist assistant students."
+     "I love my job, and I get to precept anesthesiologist assistant students."
     ]
    },
    {
@@ -276,7 +278,8 @@
     "quote": "See if the explanations help __before you spend anything.__",
     "paras": [
      "Three sample questions are free, with full explanations and no account needed. The link is in the bio."
-    ]
+    ],
+    "share": "Wishing you the very best as you prepare!"
    }
   ]
  },
@@ -287,8 +290,8 @@
    {
     "type": "photocover",
     "photo": "home-3",
-    "title": "CAA. Husband. Dad.",
-    "size": 104
+    "title": "Work, family, and where MACPrep fits.",
+    "size": 84
    },
    {
     "type": "text",
